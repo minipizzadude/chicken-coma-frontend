@@ -1,0 +1,71 @@
+/* Chicken Coma Custom Styles */
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Typography Enhancements */
+/* Section headings use serif font */
+h1, h2 {
+    font-family: 'Crimson Text', 'Times New Roman', serif;
+}
+
+/* All other elements use modern sans-serif */
+h3, h4, h5, h6, button, .menu-item-name, .price {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 700;
+}
+
+/* Menu Items Specific Typography */
+.menu-item-name {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+}
+
+/* Price Typography */
+.price {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+}
+
+/* Button Typography */
+button {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+}
+
+/* Transitions - specific elements only */
+button, a, .card {
+    transition-property: background-color, color, border-color, box-shadow;
+    transition-duration: 200ms;
+    transition-timing-function: ease;
+}
+
+/* Hover Effects */
+.hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom Focus States */
+input:focus, textarea:focus {
+    outline: 2px solid #0f172a;
+    outline-offset: 2px;
+}
+
+/* Image Loading */
+img {
+    transition: opacity 300ms ease;
+}
+
+/* Selection Color */
+::selection {
+    background-color: #ECEC75;
+    color: #0f172a;
+}
+
+/* Prevent Center Alignment */
+.App {
+    text-align: left;
+}
