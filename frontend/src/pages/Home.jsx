@@ -283,7 +283,7 @@ const Home = () => {
 
             <div className="rounded-2xl overflow-hidden shadow-xl h-[400px]">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2427.1!2d13.4017!3d52.5453!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a851e4c8d3e7ab%3A0x1234!2sWichertstra%C3%9Fe%2018%2C%2010439%20Berlin!5e0!3m2!1sen!2sde!4v1234567890"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19409.13028811597!2d13.4198313!3d52.5489692!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a8530061e1573d%3A0xf30930bfbe8e39ef!2sChicken%20Coma!5e0!3m2!1sen!2sde!4v1766100610831!5m2!1sen!2sde"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
