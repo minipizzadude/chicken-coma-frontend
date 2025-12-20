@@ -284,9 +284,19 @@ const Menu = () => {
                 Call to Order
               </button>
             </a>
-            <a href="https://www.ubereats.com" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.ubereats.com/de-en/store/chicken-coma/eTTTkf9QWHiB-RgipQlFjQ" target="_blank" rel="noopener noreferrer">
               <button className="bg-white text-black px-8 py-4 rounded-lg font-semibold border-2 border-black hover:bg-black hover:text-white transition-colors text-lg">
                 Order on Uber Eats
+              </button>
+            </a>
+            <a href="https://wolt.com/en/deu/berlin/restaurant/chicken-coma" target="_blank" rel="noopener noreferrer">
+              <button className="bg-white text-black px-8 py-4 rounded-lg font-semibold border-2 border-black hover:bg-black hover:text-white transition-colors text-lg">
+                Order on Wolt
+              </button>
+            </a>
+            <a href="https://www.lieferando.de/en/menu/chicken-coma" target="_blank" rel="noopener noreferrer">
+              <button className="bg-white text-black px-8 py-4 rounded-lg font-semibold border-2 border-black hover:bg-black hover:text-white transition-colors text-lg">
+                Order on Lieferando
               </button>
             </a>
           </div>

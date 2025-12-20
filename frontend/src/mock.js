@@ -21,9 +21,9 @@ export const socialMedia = {
 };
 
 export const deliveryPlatforms = [
-  { name: "Uber Eats", url: "https://www.ubereats.com", icon: "UtensilsCrossed" },
-  { name: "Lieferando", url: "https://www.lieferando.de", icon: "Bike" },
-  { name: "Wolt", url: "https://wolt.com", icon: "ShoppingBag" }
+  { name: "Uber Eats", url: "https://www.ubereats.com/de-en/store/chicken-coma/eTTTkf9QWHiB-RgipQlFjQ", icon: "UtensilsCrossed" },
+  { name: "Lieferando", url: "https://www.lieferando.de/en/menu/chicken-coma", icon: "Bike" },
+  { name: "Wolt", url: "https://wolt.com/en/deu/berlin/restaurant/chicken-coma", icon: "ShoppingBag" }
 ];
 
 export const menuCategories = [
