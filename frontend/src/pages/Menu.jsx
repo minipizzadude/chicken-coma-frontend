@@ -279,7 +279,7 @@ const Menu = () => {
             Call us or order through your favorite delivery platform
           </p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href="tel:+493012345678">
+            <a href="tel:+49 30 2630 5212">
               <button className="bg-black text-white px-8 py-4 rounded-lg font-semibold hover:bg-gray-800 transition-colors text-lg">
                 Call to Order
               </button>
